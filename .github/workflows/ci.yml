@@ -19,7 +19,7 @@ jobs:
       - uses: arduino/setup-protoc@v3.0.0
         with:
           repo-token: ${{ secrets.GITHUB_TOKEN }}
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
       - run: cargo test --release
 
   rustfmt:
@@ -54,4 +54,4 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
       - name: typos-action
-        uses: crate-ci/typos@v1.51.1
+        uses: crate-ci/typos@v1.52.2
