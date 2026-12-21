@@ -20,7 +20,7 @@ fn test_cannot_increase_balance_with_zero_value() {
 }
 
 #[test]
-#[fork(url: "http://188.34.188.184:7070/rpc/v0_8", block_number: 997509)]
+#[fork(url: "https://rpc.pathfinder.swmansion.com/testnet-sepolia/rpc/v0_10", block_number: 997509)]
 #[feature("safe_dispatcher")]
 fn test_cannot_increase_balance_with_zero_value_fork() {
     let contract_address = 0x06731fc32c9970eaea05f4565c0fcf3e8480bc0de9947c905216a3cebfc511b9
