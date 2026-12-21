@@ -56,7 +56,7 @@ trait IHelloStarknet<TContractState> {
 }
 
 #[test]
-#[fork(url: "http://188.34.188.184:7070/rpc/v0_8", block_number: 947567)]
+#[fork(url: "https://rpc.pathfinder.swmansion.com/testnet-sepolia/rpc/v0_10", block_number: 947567)]
 fn test_increase_balance() {
     let contract_address: ContractAddress =
         0x000fa8e78a86a612746455cfeb98012e67ec3426b41a20278d5e7237bcab7413
