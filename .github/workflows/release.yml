@@ -18,7 +18,7 @@ jobs:
 
       - name: Get version from Cargo.toml
         id: lookupVersion
-        uses: mikefarah/yq@v4.54.3
+        uses: mikefarah/yq@v4.55.1
         with:
           cmd: yq -oy '"v" + .workspace.package.version' 'Cargo.toml'
 
@@ -75,7 +75,7 @@ jobs:
 
       - name: Install cross
         if: matrix.cross
-        uses: taiki-e/install-action@v2.90.11
+        uses: taiki-e/install-action@v2.91.12
         with:
           tool: cross
 

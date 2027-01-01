@@ -54,7 +54,7 @@ jobs:
           scarb-version: latest
 
       - name: Install Starknet Foundry
-        uses: foundry-rs/setup-snfoundry@v6.0.0
+        uses: foundry-rs/setup-snfoundry@v6.0.1
 
       - name: Run tests
         run: cargo test --release
@@ -92,7 +92,7 @@ jobs:
           scarb-version: nightly
 
       - name: Install Starknet Foundry
-        uses: foundry-rs/setup-snfoundry@v6.0.0
+        uses: foundry-rs/setup-snfoundry@v6.0.1
 
       - name: Run tests
         run: cargo test --release
